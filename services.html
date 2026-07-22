@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programs &amp; Services | U.S. Office of Demonstration Services (FICTIONAL DEMO)</title>
+  <meta name="description" content="Programs page of a fictional demo agency site built with USWDS. Not a real government website." />
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/css/uswds.min.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="usa-skipnav" href="#main-content">Skip to main content</a>
+
+  <section class="usa-site-alert usa-site-alert--emergency" aria-label="Demo site notice">
+    <div class="usa-alert">
+      <div class="usa-alert__body">
+        <p class="usa-alert__text">
+          <strong>Demonstration site.</strong> The "U.S. Office of Demonstration Services" is a
+          fictional agency. This site is a public learning exercise built with the
+          <a class="usa-link usa-link--alt" href="https://designsystem.digital.gov/">U.S. Web Design System</a>
+          and is <strong>not</strong> a government website.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="usa-banner" aria-label="Official website of the United States government">
+    <div class="usa-accordion">
+      <header class="usa-banner__header">
+        <div class="usa-banner__inner">
+          <div class="grid-col-auto">
+            <img aria-hidden="true" class="usa-banner__header-flag" src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/us_flag_small.png" alt="" />
+          </div>
+          <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+            <p class="usa-banner__header-text">An official website of the United States government</p>
+            <p class="usa-banner__header-action">Here’s how you know</p>
+          </div>
+          <button type="button" class="usa-accordion__button usa-banner__button" aria-expanded="false" aria-controls="gov-banner-default">
+            <span class="usa-banner__button-text">Here’s how you know</span>
+          </button>
+        </div>
+      </header>
+      <div class="usa-banner__content usa-accordion__content" id="gov-banner-default">
+        <div class="grid-row grid-gap-lg">
+          <div class="usa-banner__guidance tablet:grid-col-6">
+            <img class="usa-banner__icon usa-media-block__img" src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/icon-dot-gov.svg" role="img" alt="" aria-hidden="true" />
+            <div class="usa-media-block__body">
+              <p>
+                <strong>Official websites use .gov</strong><br />
+                A <strong>.gov</strong> website belongs to an official government organization in the United States.
+              </p>
+            </div>
+          </div>
+          <div class="usa-banner__guidance tablet:grid-col-6">
+            <img class="usa-banner__icon usa-media-block__img" src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/icon-https.svg" role="img" alt="" aria-hidden="true" />
+            <div class="usa-media-block__body">
+              <p>
+                <strong>Secure .gov websites use HTTPS</strong><br />
+                A <strong>lock</strong> or <strong>https://</strong> means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="usa-overlay"></div>
+
+  <header class="usa-header usa-header--extended">
+    <div class="usa-navbar">
+      <div class="usa-logo">
+        <em class="usa-logo__text">
+          <a href="index.html" title="U.S. Office of Demonstration Services home">U.S. Office of Demonstration Services</a>
+        </em>
+      </div>
+      <button type="button" class="usa-menu-btn">Menu</button>
+    </div>
+    <nav aria-label="Primary navigation" class="usa-nav">
+      <div class="usa-nav__inner">
+        <button type="button" class="usa-nav__close">
+          <img src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/usa-icons/close.svg" role="img" alt="Close" />
+        </button>
+        <ul class="usa-nav__primary usa-accordion">
+          <li class="usa-nav__primary-item">
+            <a href="index.html" class="usa-nav-link"><span>Home</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="services.html" class="usa-nav-link usa-current"><span>Programs &amp; Services</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="about.html" class="usa-nav-link"><span>About ODS</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="contact.html" class="usa-nav-link"><span>Contact</span></a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="grid-container usa-section">
+      <h1>Programs &amp; Services</h1>
+      <p class="usa-intro">
+        Placeholder programs showing the content patterns agencies use: process steps,
+        accordions for eligibility details, and step indicators for multi-part applications.
+      </p>
+
+      <h2>Apply for a demonstration benefit</h2>
+      <!-- Step indicator: how agencies communicate multi-step processes -->
+      <div class="usa-step-indicator usa-step-indicator--counters" aria-label="Application progress">
+        <ol class="usa-step-indicator__segments">
+          <li class="usa-step-indicator__segment usa-step-indicator__segment--complete">
+            <span class="usa-step-indicator__segment-label">Check eligibility <span class="usa-sr-only">completed</span></span>
+          </li>
+          <li class="usa-step-indicator__segment usa-step-indicator__segment--current" aria-current="true">
+            <span class="usa-step-indicator__segment-label">Gather documents</span>
+          </li>
+          <li class="usa-step-indicator__segment">
+            <span class="usa-step-indicator__segment-label">Submit application <span class="usa-sr-only">not completed</span></span>
+          </li>
+          <li class="usa-step-indicator__segment">
+            <span class="usa-step-indicator__segment-label">Receive decision <span class="usa-sr-only">not completed</span></span>
+          </li>
+        </ol>
+      </div>
+
+      <h2 class="margin-top-6">Program details</h2>
+      <!-- Accordion: the standard pattern for eligibility / FAQ content -->
+      <div class="usa-accordion usa-accordion--bordered" data-allow-multiple>
+        <h3 class="usa-accordion__heading">
+          <button type="button" class="usa-accordion__button" aria-expanded="true" aria-controls="prog-a">
+            Demonstration Benefits Program
+          </button>
+        </h3>
+        <div id="prog-a" class="usa-accordion__content usa-prose">
+          <p>
+            Fictional program text. A real page would state who qualifies, what documents are
+            needed, processing timelines, and how to appeal a decision — written in plain
+            language per the Plain Writing Act of 2010.
+          </p>
+        </div>
+        <h3 class="usa-accordion__heading">
+          <button type="button" class="usa-accordion__button" aria-expanded="false" aria-controls="prog-b">
+            Partner Grants Program
+          </button>
+        </h3>
+        <div id="prog-b" class="usa-accordion__content usa-prose">
+          <p>
+            Fictional program text. Real grant pages link to opportunity listings on
+            grants.gov and publish award data to usaspending.gov.
+          </p>
+        </div>
+        <h3 class="usa-accordion__heading">
+          <button type="button" class="usa-accordion__button" aria-expanded="false" aria-controls="prog-c">
+            Records &amp; FOIA Requests
+          </button>
+        </h3>
+        <div id="prog-c" class="usa-accordion__content usa-prose">
+          <p>
+            Fictional program text. Every real agency site must link a FOIA request process;
+            most route requests through foia.gov.
+          </p>
+        </div>
+      </div>
+
+      <div class="usa-alert usa-alert--info margin-top-6">
+        <div class="usa-alert__body">
+          <h4 class="usa-alert__heading">Developer note</h4>
+          <p class="usa-alert__text">
+            The step indicator, bordered accordion, and this info alert are stock USWDS
+            components — no custom CSS was needed for anything on this page.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="usa-footer usa-footer--big">
+    <div class="grid-container usa-footer__return-to-top">
+      <a href="#">Return to top</a>
+    </div>
+    <div class="usa-footer__primary-section">
+      <div class="grid-container">
+        <div class="grid-row grid-gap">
+          <div class="tablet:grid-col-8">
+            <nav class="usa-footer__nav" aria-label="Footer navigation">
+              <div class="grid-row grid-gap-4">
+                <div class="mobile-lg:grid-col-6 desktop:grid-col-6">
+                  <section class="usa-footer__primary-content usa-footer__primary-content--collapsible">
+                    <h4 class="usa-footer__primary-link">Agency</h4>
+                    <ul class="usa-list usa-list--unstyled">
+                      <li class="usa-footer__secondary-link"><a href="about.html">About ODS</a></li>
+                      <li class="usa-footer__secondary-link"><a href="services.html">Programs &amp; Services</a></li>
+                      <li class="usa-footer__secondary-link"><a href="contact.html">Contact us</a></li>
+                    </ul>
+                  </section>
+                </div>
+                <div class="mobile-lg:grid-col-6 desktop:grid-col-6">
+                  <section class="usa-footer__primary-content usa-footer__primary-content--collapsible">
+                    <h4 class="usa-footer__primary-link">About this demo</h4>
+                    <ul class="usa-list usa-list--unstyled">
+                      <li class="usa-footer__secondary-link"><a href="https://designsystem.digital.gov/">U.S. Web Design System</a></li>
+                      <li class="usa-footer__secondary-link"><a href="https://github.com/danielneustadter/uswds-agency-demo">Source code on GitHub</a></li>
+                      <li class="usa-footer__secondary-link"><a href="https://digital.gov/resources/21st-century-integrated-digital-experience-act/">21st Century IDEA</a></li>
+                    </ul>
+                  </section>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="usa-footer__secondary-section">
+      <div class="grid-container">
+        <div class="usa-footer__logo grid-row grid-gap-2">
+          <div class="grid-col-auto">
+            <p class="usa-footer__logo-heading">U.S. Office of Demonstration Services</p>
+          </div>
+        </div>
+        <p class="usa-footer__contact-heading margin-top-2 font-body-2xs text-base-dark">
+          This is a fictional agency created for a public web-development demonstration.
+          It is not affiliated with the United States government.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/js/uswds.min.js"></script>
+</body>
+</html>

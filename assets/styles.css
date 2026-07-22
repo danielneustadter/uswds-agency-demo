@@ -1,0 +1,16 @@
+/* Site-specific overrides on top of USWDS defaults.
+   Real agency teams would instead compile USWDS from Sass with
+   design tokens (colors, type scale) set in _uswds-theme.scss. */
+
+/* The stock usa-hero expects a background image shipped with the
+   compiled theme; supply our own so the CDN build works. */
+.ods-hero {
+  background-image: linear-gradient(rgba(11, 35, 66, 0.85), rgba(11, 35, 66, 0.85)),
+    repeating-linear-gradient(45deg, #1a4480 0, #1a4480 2px, #162e51 2px, #162e51 24px);
+  background-color: #162e51;
+}
+
+/* Keep the demo disclaimer visually distinct from real emergency alerts. */
+.usa-site-alert--emergency .usa-alert {
+  border-left: 0;
+}

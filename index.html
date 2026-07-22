@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | U.S. Office of Demonstration Services (FICTIONAL DEMO)</title>
+  <meta name="description" content="Fictional demo agency website built with the U.S. Web Design System (USWDS) for learning purposes. Not a real government website." />
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/css/uswds.min.css" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="usa-skipnav" href="#main-content">Skip to main content</a>
+
+  <!-- DEMO DISCLAIMER — uses the USWDS "site alert" component -->
+  <section class="usa-site-alert usa-site-alert--emergency" aria-label="Demo site notice">
+    <div class="usa-alert">
+      <div class="usa-alert__body">
+        <p class="usa-alert__text">
+          <strong>Demonstration site.</strong> The "U.S. Office of Demonstration Services" is a
+          fictional agency. This site is a public learning exercise built with the
+          <a class="usa-link usa-link--alt" href="https://designsystem.digital.gov/">U.S. Web Design System</a>
+          and is <strong>not</strong> a government website.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOV BANNER — the "Here's how you know" component -->
+  <section class="usa-banner" aria-label="Official website of the United States government">
+    <div class="usa-accordion">
+      <header class="usa-banner__header">
+        <div class="usa-banner__inner">
+          <div class="grid-col-auto">
+            <img aria-hidden="true" class="usa-banner__header-flag" src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/us_flag_small.png" alt="" />
+          </div>
+          <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+            <p class="usa-banner__header-text">An official website of the United States government</p>
+            <p class="usa-banner__header-action">Here’s how you know</p>
+          </div>
+          <button type="button" class="usa-accordion__button usa-banner__button" aria-expanded="false" aria-controls="gov-banner-default">
+            <span class="usa-banner__button-text">Here’s how you know</span>
+          </button>
+        </div>
+      </header>
+      <div class="usa-banner__content usa-accordion__content" id="gov-banner-default">
+        <div class="grid-row grid-gap-lg">
+          <div class="usa-banner__guidance tablet:grid-col-6">
+            <img class="usa-banner__icon usa-media-block__img" src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/icon-dot-gov.svg" role="img" alt="" aria-hidden="true" />
+            <div class="usa-media-block__body">
+              <p>
+                <strong>Official websites use .gov</strong><br />
+                A <strong>.gov</strong> website belongs to an official government organization in the United States.
+              </p>
+            </div>
+          </div>
+          <div class="usa-banner__guidance tablet:grid-col-6">
+            <img class="usa-banner__icon usa-media-block__img" src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/icon-https.svg" role="img" alt="" aria-hidden="true" />
+            <div class="usa-media-block__body">
+              <p>
+                <strong>Secure .gov websites use HTTPS</strong><br />
+                A <strong>lock</strong> (<span class="icon-lock"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="64" viewBox="0 0 52 64" class="usa-banner__lock-image" role="img" aria-labelledby="banner-lock-description" focusable="false"><title id="banner-lock-title">Lock</title><desc id="banner-lock-description">Locked padlock icon</desc><path fill="#000000" fill-rule="evenodd" d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"/></svg></span>) or <strong>https://</strong> means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="usa-overlay"></div>
+
+  <!-- HEADER + PRIMARY NAV -->
+  <header class="usa-header usa-header--extended">
+    <div class="usa-navbar">
+      <div class="usa-logo">
+        <em class="usa-logo__text">
+          <a href="index.html" title="U.S. Office of Demonstration Services home">U.S. Office of Demonstration Services</a>
+        </em>
+      </div>
+      <button type="button" class="usa-menu-btn">Menu</button>
+    </div>
+    <nav aria-label="Primary navigation" class="usa-nav">
+      <div class="usa-nav__inner">
+        <button type="button" class="usa-nav__close">
+          <img src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/usa-icons/close.svg" role="img" alt="Close" />
+        </button>
+        <ul class="usa-nav__primary usa-accordion">
+          <li class="usa-nav__primary-item">
+            <a href="index.html" class="usa-nav-link usa-current"><span>Home</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="services.html" class="usa-nav-link"><span>Programs &amp; Services</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="about.html" class="usa-nav-link"><span>About ODS</span></a>
+          </li>
+          <li class="usa-nav__primary-item">
+            <a href="contact.html" class="usa-nav-link"><span>Contact</span></a>
+          </li>
+        </ul>
+        <section aria-label="Search component">
+          <form class="usa-search usa-search--small" role="search">
+            <label class="usa-sr-only" for="search-field">Search</label>
+            <input class="usa-input" id="search-field" type="search" name="search" placeholder="Search (demo)" />
+            <button class="usa-button" type="submit">
+              <img src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/img/usa-icons-bg/search--white.svg" class="usa-search__submit-icon" alt="Search" />
+            </button>
+          </form>
+        </section>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="usa-hero ods-hero" aria-label="Introduction">
+      <div class="grid-container">
+        <div class="usa-hero__callout">
+          <h1 class="usa-hero__heading">
+            <span class="usa-hero__heading--alt">Serving the public:</span>
+            Modern digital services, delivered.
+          </h1>
+          <p>
+            The Office of Demonstration Services (ODS) helps the public understand how
+            federal websites are designed, built, and secured.
+          </p>
+          <a class="usa-button" href="services.html">Explore our programs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAGLINE -->
+    <section class="grid-container usa-section">
+      <div class="grid-row grid-gap">
+        <div class="tablet:grid-col-4">
+          <h2 class="font-heading-xl margin-top-0 tablet:margin-bottom-0">
+            A modern, accessible front door to government services.
+          </h2>
+        </div>
+        <div class="tablet:grid-col-8 usa-prose">
+          <p>
+            Federal agencies are required by the 21st Century IDEA to provide websites that are
+            accessible, consistent, searchable, and secure. Agencies meet that bar with the
+            U.S. Web Design System — the same open-source component library this demo is built on.
+          </p>
+          <p>
+            Every element on this page — the banner above, this layout grid, the cards below —
+            is a stock USWDS component. View the page source to see how each one is assembled.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="usa-section usa-section--light">
+      <div class="grid-container">
+        <h2 class="font-heading-lg margin-top-0">What we do</h2>
+        <ul class="usa-card-group">
+          <li class="usa-card tablet:grid-col-4">
+            <div class="usa-card__container">
+              <div class="usa-card__header"><h3 class="usa-card__heading">Benefits &amp; Eligibility</h3></div>
+              <div class="usa-card__body">
+                <p>Check eligibility for demonstration benefits and apply online through a guided, plain-language form flow.</p>
+              </div>
+              <div class="usa-card__footer"><a href="services.html" class="usa-button usa-button--outline">Learn more</a></div>
+            </div>
+          </li>
+          <li class="usa-card tablet:grid-col-4">
+            <div class="usa-card__container">
+              <div class="usa-card__header"><h3 class="usa-card__heading">Grants &amp; Funding</h3></div>
+              <div class="usa-card__body">
+                <p>Find open funding opportunities for state, local, and tribal partners in the demonstration program.</p>
+              </div>
+              <div class="usa-card__footer"><a href="services.html" class="usa-button usa-button--outline">Learn more</a></div>
+            </div>
+          </li>
+          <li class="usa-card tablet:grid-col-4">
+            <div class="usa-card__container">
+              <div class="usa-card__header"><h3 class="usa-card__heading">Forms &amp; Records</h3></div>
+              <div class="usa-card__body">
+                <p>Request records, submit standard forms, and track the status of an existing case number.</p>
+              </div>
+              <div class="usa-card__footer"><a href="contact.html" class="usa-button usa-button--outline">Learn more</a></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="usa-footer usa-footer--big">
+    <div class="grid-container usa-footer__return-to-top">
+      <a href="#">Return to top</a>
+    </div>
+    <div class="usa-footer__primary-section">
+      <div class="grid-container">
+        <div class="grid-row grid-gap">
+          <div class="tablet:grid-col-8">
+            <nav class="usa-footer__nav" aria-label="Footer navigation">
+              <div class="grid-row grid-gap-4">
+                <div class="mobile-lg:grid-col-6 desktop:grid-col-6">
+                  <section class="usa-footer__primary-content usa-footer__primary-content--collapsible">
+                    <h4 class="usa-footer__primary-link">Agency</h4>
+                    <ul class="usa-list usa-list--unstyled">
+                      <li class="usa-footer__secondary-link"><a href="about.html">About ODS</a></li>
+                      <li class="usa-footer__secondary-link"><a href="services.html">Programs &amp; Services</a></li>
+                      <li class="usa-footer__secondary-link"><a href="contact.html">Contact us</a></li>
+                    </ul>
+                  </section>
+                </div>
+                <div class="mobile-lg:grid-col-6 desktop:grid-col-6">
+                  <section class="usa-footer__primary-content usa-footer__primary-content--collapsible">
+                    <h4 class="usa-footer__primary-link">About this demo</h4>
+                    <ul class="usa-list usa-list--unstyled">
+                      <li class="usa-footer__secondary-link"><a href="https://designsystem.digital.gov/">U.S. Web Design System</a></li>
+                      <li class="usa-footer__secondary-link"><a href="https://github.com/danielneustadter/uswds-agency-demo">Source code on GitHub</a></li>
+                      <li class="usa-footer__secondary-link"><a href="https://digital.gov/resources/21st-century-integrated-digital-experience-act/">21st Century IDEA</a></li>
+                    </ul>
+                  </section>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="usa-footer__secondary-section">
+      <div class="grid-container">
+        <div class="usa-footer__logo grid-row grid-gap-2">
+          <div class="grid-col-auto">
+            <p class="usa-footer__logo-heading">U.S. Office of Demonstration Services</p>
+          </div>
+        </div>
+        <p class="usa-footer__contact-heading margin-top-2 font-body-2xs text-base-dark">
+          This is a fictional agency created for a public web-development demonstration.
+          It is not affiliated with the United States government.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@uswds/uswds@3.8.1/dist/js/uswds.min.js"></script>
+</body>
+</html>
